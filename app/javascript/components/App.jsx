@@ -1,7 +1,8 @@
 import React from "react";
+import CategoriesList from "./categories_list";
 
 const App = () => {
-  return <h1>11Hello from react</h1>;
+  return (<CategoriesList />);
 };
 
-export default App;  
+export default App;
